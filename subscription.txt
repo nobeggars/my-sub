@@ -57,6 +57,36 @@
         "settings": {
           "vnext": [
             {
+              "address": "188.225.62.37",
+              "port": 443,
+              "users": [
+                {
+                  "id": "f1cdc512-1061-4f94-86f7-cac1870f5b9b",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "xcterm.com",
+            "fingerprint": "firefox"
+          },
+          "grpcSettings": {
+            "serviceName": "xcterm.de",
+            "multiMode": true
+          }
+        }
+      },
+      {
+        "tag": "cand-02",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
               "address": "5.178.85.33",
               "port": 443,
               "users": [
@@ -75,35 +105,6 @@
           "tlsSettings": {
             "serverName": "vk.mensnewspaper.ru",
             "fingerprint": "ios"
-          }
-        }
-      },
-      {
-        "tag": "cand-02",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "79.174.92.10",
-              "port": 443,
-              "users": [
-                {
-                  "id": "e328d380-cfa4-4396-bde8-bba370a64bfb",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "raw",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "data-1.1984vpn.ru",
-            "publicKey": "iS0HfYXNEjGXSYLLNBY_uc2ILSfOqqMpgKb_29jMxWI",
-            "fingerprint": "firefox",
-            "shortId": "4640a2f00a8b7e02"
           }
         }
       },
