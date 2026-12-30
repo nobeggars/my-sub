@@ -73,7 +73,7 @@
           "security": "tls",
           "tlsSettings": {
             "serverName": "31.177.111.141",
-            "fingerprint": "firefox"
+            "fingerprint": "edge"
           },
           "wsSettings": {
             "path": "/service/events/404a24ab3a2c/",
@@ -105,7 +105,7 @@
           "security": "tls",
           "tlsSettings": {
             "serverName": "31.177.111.141",
-            "fingerprint": "safari"
+            "fingerprint": "firefox"
           },
           "wsSettings": {
             "path": "/service/events/404a24ab3a2c/",
@@ -137,7 +137,7 @@
           "security": "tls",
           "tlsSettings": {
             "serverName": "31.177.111.141",
-            "fingerprint": "edge"
+            "fingerprint": "firefox"
           },
           "wsSettings": {
             "path": "/service/events/404a24ab3a2c/",
@@ -153,7 +153,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "188.225.62.37",
+              "address": "31.177.111.141",
               "port": 443,
               "users": [
                 {
@@ -165,48 +165,22 @@
           ]
         },
         "streamSettings": {
-          "network": "grpc",
+          "network": "ws",
           "security": "tls",
           "tlsSettings": {
-            "serverName": "xcterm.com",
-            "fingerprint": "firefox"
+            "serverName": "31.177.111.141",
+            "fingerprint": "qq"
           },
-          "grpcSettings": {
-            "serviceName": "xcterm.de",
-            "multiMode": true
+          "wsSettings": {
+            "path": "/service/events/404a24ab3a2c/",
+            "headers": {
+              "Host": "31.177.111.141"
+            }
           }
         }
       },
       {
         "tag": "cand-05",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "46.243.233.48",
-              "port": 443,
-              "users": [
-                {
-                  "id": "180cd345-0b25-4fb4-9d51-a7b9f65a9b03",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "raw",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "sq8.vingrod.com",
-            "publicKey": "4Wb2F1Ac28Vk5rr_iwh9rH8PNgpQKBvObwK32OMPnEA",
-            "fingerprint": "firefox"
-          }
-        }
-      },
-      {
-        "tag": "cand-06",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -233,7 +207,7 @@
         }
       },
       {
-        "tag": "cand-07",
+        "tag": "cand-06",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -265,7 +239,7 @@
         }
       },
       {
-        "tag": "cand-08",
+        "tag": "cand-07",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -294,7 +268,7 @@
         }
       },
       {
-        "tag": "cand-09",
+        "tag": "cand-08",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -318,6 +292,35 @@
             "serverName": "fuck.rkn",
             "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
             "fingerprint": "firefox",
+            "shortId": "01"
+          }
+        }
+      },
+      {
+        "tag": "cand-09",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "51.158.206.26",
+              "port": 23576,
+              "users": [
+                {
+                  "id": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "raw",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "fuck.rkn",
+            "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
+            "fingerprint": "chrome",
             "shortId": "01"
           }
         }
@@ -357,7 +360,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "51.158.206.26",
+              "address": "51.158.206.34",
               "port": 23576,
               "users": [
                 {
@@ -375,7 +378,7 @@
           "realitySettings": {
             "serverName": "fuck.rkn",
             "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-            "fingerprint": "chrome",
+            "fingerprint": "firefox",
             "shortId": "01"
           }
         }
@@ -404,7 +407,7 @@
           "realitySettings": {
             "serverName": "fuck.rkn",
             "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-            "fingerprint": "firefox",
+            "fingerprint": "chrome",
             "shortId": "01"
           }
         }
@@ -415,11 +418,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "51.158.206.34",
-              "port": 23576,
+              "address": "47.253.226.114",
+              "port": 443,
               "users": [
                 {
-                  "id": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
+                  "id": "055a1ce8-2a16-4a0d-a2c2-22826c9b2413",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -431,10 +434,9 @@
           "network": "raw",
           "security": "reality",
           "realitySettings": {
-            "serverName": "fuck.rkn",
-            "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-            "fingerprint": "chrome",
-            "shortId": "01"
+            "serverName": "www.cloudflare.com",
+            "publicKey": "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc",
+            "fingerprint": "chrome"
           }
         }
       },
@@ -490,7 +492,7 @@
           "realitySettings": {
             "serverName": "www.cloudflare.com",
             "publicKey": "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc",
-            "fingerprint": "chrome"
+            "fingerprint": "firefox"
           }
         }
       },
@@ -518,40 +520,12 @@
           "realitySettings": {
             "serverName": "www.cloudflare.com",
             "publicKey": "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc",
-            "fingerprint": "firefox"
-          }
-        }
-      },
-      {
-        "tag": "cand-17",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "47.253.226.114",
-              "port": 443,
-              "users": [
-                {
-                  "id": "055a1ce8-2a16-4a0d-a2c2-22826c9b2413",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "raw",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.cloudflare.com",
-            "publicKey": "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc",
             "fingerprint": "ios"
           }
         }
       },
       {
-        "tag": "cand-18",
+        "tag": "cand-17",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -580,7 +554,7 @@
         }
       },
       {
-        "tag": "cand-19",
+        "tag": "cand-18",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -609,7 +583,7 @@
         }
       },
       {
-        "tag": "cand-20",
+        "tag": "cand-19",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -633,6 +607,35 @@
             "serverName": "www.cloudflare.com",
             "publicKey": "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs",
             "fingerprint": "chrome",
+            "shortId": "896f52ba2cfca903"
+          }
+        }
+      },
+      {
+        "tag": "cand-20",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "47.251.108.158",
+              "port": 443,
+              "users": [
+                {
+                  "id": "975fc322-6e38-434b-a53c-d39fed49b9a9",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "raw",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "www.cloudflare.com",
+            "publicKey": "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs",
+            "fingerprint": "ios",
             "shortId": "896f52ba2cfca903"
           }
         }
@@ -819,42 +822,13 @@
           "realitySettings": {
             "serverName": "www.cloudflare.com",
             "publicKey": "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs",
-            "fingerprint": "ios",
-            "shortId": "896f52ba2cfca903"
-          }
-        }
-      },
-      {
-        "tag": "cand-22",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "47.251.108.158",
-              "port": 443,
-              "users": [
-                {
-                  "id": "975fc322-6e38-434b-a53c-d39fed49b9a9",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "raw",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.cloudflare.com",
-            "publicKey": "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs",
             "fingerprint": "firefox",
             "shortId": "896f52ba2cfca903"
           }
         }
       },
       {
-        "tag": "cand-23",
+        "tag": "cand-22",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -934,8 +908,7 @@
           "tag": "best_ping_balancer",
           "selector": [
             "cand-21",
-            "cand-22",
-            "cand-23"
+            "cand-22"
           ],
           "strategy": {
             "type": "leastPing"
@@ -949,8 +922,7 @@
       "probeUrl": "https://www.google.com/generate_204",
       "subjectSelector": [
         "cand-21",
-        "cand-22",
-        "cand-23"
+        "cand-22"
       ]
     }
   }
